@@ -1,6 +1,11 @@
 Welcome to the splunk3d wiki!
 Installation / testing details will go here
 
+## Description
+Splunk3D will provide 3D visualizations from Splunk search data and events. It will use procedural generation techniques (via seedable PRNG) to generate object properties - textures, shapes, etc - such that a given source or event type will be visually recognizable. Ultimately, the result should be a 3D display from which one could draw lots of information at a glance: "Lots of lava balls means lots of firewall denies", for example.
+
+Most of the necessary input-to-3D-object pipeline was already written for DronesoundTV (see my repositories), so I need only connect that code to Splunk, and provide an interface and conduit between user and the visualization.
+
 ## Setup
 * Make sure your Splunk, Splunk Javascript SDK (Node.js) are working
 * Also required: JQuery, Three.js, Tween.js
