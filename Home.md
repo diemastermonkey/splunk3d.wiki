@@ -7,10 +7,11 @@ Splunk3D will provide 3D visualizations from Splunk search data and events. It w
 Most of the necessary input-to-3D-object pipeline was already written for DronesoundTV (see my repositories), so I need only connect that code to Splunk, and provide an interface and conduit between user and the visualization.
 
 ## Setup
-* Make sure your Splunk, Splunk Javascript SDK (Node.js) are working
+* Probably not ready for you to replicate, yet. But...
+* Make sure your Splunk, and Splunk Javascript SDK (w/Node.js) are working
 * Also required: JQuery, Three.js, Tween.js
-* Note: Alternatively, you can probably use your own webserver instead of Node
-* Set your Splunk server/creds in the source around line 100 (later, a form will be provided)
+* Note: You can probably use your own webserver instead of Node
+* Set Splunk server/creds in splunk3d.html, near line 100 (later, a form will be provided)
 
 ## Screenshots
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/Screenshot%20from%202019-04-16%2010-45-30.png)
