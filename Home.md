@@ -1,4 +1,4 @@
-The splunk3d wiki: Install/test details will go here
+Splunk3d wiki: Install/test details will go here. See screenshots below!
 
 ## Description
 Splunk3D will provide 3D visualizations from Splunk search data and events. It will use procedural generation techniques (via seedable PRNG) to generate object properties - textures, shapes, etc - such that a given source or event type will be visually recognizable. Ultimately, the result should be a 3D display from which one could draw lots of information at a glance: "Lots of lava balls means lots of firewall denies", for example.
