@@ -20,6 +20,5 @@ https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/splunk3d-dev
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-16%2010-45-30.png)
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-15%2013-01-38.png)
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-15%2013-03-21.png)
-![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-15%2013-04-13.png)
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-15%2013-10-13.png)
 
