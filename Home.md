@@ -1,16 +1,16 @@
-Splunk3d wiki: Install/test details will go here. See screenshots below!
+Splunk3d wiki: Install/test details will go here. Screenshots below!
 
 ## Description
-Splunk3D will provide 3D visualizations from Splunk search data and events. It will use procedural generation techniques (via seedable PRNG) to generate object properties - textures, shapes, etc - such that a given source or event type will be visually recognizable. Ultimately, the result should be a 3D display from which one could draw lots of information at a glance: "Lots of lava balls means lots of firewall denies", for example.
+Splunk3D will turn Splunk search results into 3D visualizations. It will use procedural generation techniques (via seedable PRNG) to generate object properties - textures, shapes, etc - such that sources and events will be visually recognizable. Ultimately, the result is an informative 3D display: "Lots of lava balls shooting out of a green pool? Must be many firewall denies from new sources today", for example.
 
-Most of the input-to-3D pipeline was already written for StageGhost (aka DronesoundTV - see [repository](https://github.com/diemastermonkey/stageghost)), so I need only connect that code to Splunk, and provide an interface and conduit between user and the visualization.
+Most of the input-to-3D pipeline is already written (for StageGhost aka DronesoundTV - see [repository](https://github.com/diemastermonkey/stageghost)), so I need only connect that to Splunk, and provide an interface and conduit between user and visualization.
 
 ## Setup
-* Probably not ready for you to replicate, yet. But...
+* Possibly ready to replicate, but may lack proper licenses
 * Make sure your Splunk, and Splunk Javascript SDK (w/Node.js) are working
-* Also required: JQuery, Three.js, Tween.js
+* Also required: JQuery, Three.js, Tween.js (included)
+* Set server/creds in splunk3d.html, near the top (later, a form will be provided)
 * Note: You can probably use your own webserver instead of Node
-* Set Splunk server/creds in splunk3d.html, near line 100 (later, a form will be provided)
 
 ## Demo clips (d/l only)
 https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/splunk3d-dev-demo-001.ogv
