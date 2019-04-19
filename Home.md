@@ -12,8 +12,8 @@ Most of the input-to-3D pipeline is already written (for StageGhost aka Dronesou
 * Set server/creds in splunk3d.html, near the top (later, a form will be provided)
 * Note: You can probably use your own webserver instead of Node
 
-## Demo clips (d/l only)
-https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/splunk3d-dev-demo-001.ogv
+## Demo clip (download only)
+https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/splunk3d-dev-demo-002.ogv
 
 ## Screenshots
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-17%2000-40-22.png)
