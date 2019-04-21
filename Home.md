@@ -1,9 +1,9 @@
 Splunk3d wiki: Install details pending. Screenshots/video below!
 
 ## Description
-Splunk3D will turn Splunk search results into 3D visualizations. It will use procedural generation techniques (via seedable PRNG) to generate object properties - textures, shapes, etc - such that sources and events will be visually recognizable. Ultimately, the result is an informative 3D display: "Lots of lava balls shooting out of a green pool? Must be many firewall denies from new sources today", for example.
+Splunk3D is a unique 3D visualization for Splunk. It uses procedural generation techniques (via seedable PRNG) to generate objects - shapes, textures - such that sources and events are visually recognizable. The ultimate goal is informative 3D displays: "Many lava balls shooting out of a green pool? Many firewall denies from new sources today".
 
-Most of the input-to-3D pipeline is already written (for StageGhost aka DronesoundTV - see [repository](https://github.com/diemastermonkey/stageghost)), so I need only connect that to Splunk, and provide an interface and conduit between user and visualization.
+The input-to-3D pipeline was already written for StageGhost (aka DronesoundTV - see [repository](https://github.com/diemastermonkey/stageghost)), so I need only connect that to Splunk, and provide an interface/conduit between user and display.
 
 ## Setup
 * Possibly ready to replicate, but may lack proper licenses
