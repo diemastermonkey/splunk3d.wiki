@@ -16,7 +16,7 @@ The input-to-3D pipeline was already written for StageGhost (aka DronesoundTV - 
 https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/splunk3d-dev-demo-002.ogv
 
 ## Screenshots
-![] (https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-21%2010-58-25_Legend_Simple_1.png)
+![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-21%2010-58-25_Legend_Simple_1.png)
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-18%2019-23-12.png)
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-18%2019-30-39.png)
 ![](https://github.com/diemastermonkey/splunk3d/blob/master/screenshots/Screenshot%20from%202019-04-17%2000-40-22.png)
